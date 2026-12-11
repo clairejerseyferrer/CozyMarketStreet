@@ -5,12 +5,9 @@ extends CharacterBody2D
 @export var stop_duration_min := 2.0
 @export var stop_duration_max := 5.0
 
-var speed = 100
 var direction := 1
 var is_waiting := false
-var road_y
 
-@onready var timer = $Timer
 @onready var notifier = $VisibleOnScreenNotifier2D
 @onready var sprite = $AnimatedSprite2D
 
@@ -38,7 +35,6 @@ func _ready():
 	
 	randomize()
 	
-	road_y = global_position.y
 	
 	if direction == -1:
 		sprite.flip_h = false
@@ -51,7 +47,7 @@ func _ready():
 	# Delete when off screen
 	notifier.screen_exited.connect(queue_free)
 
-func _physics_process(delta):
+func _physics_process(_delta):
 	if is_waiting:
 		velocity.x = 0
 		play_animation("idle")
