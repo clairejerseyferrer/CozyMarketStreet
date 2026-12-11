@@ -8,7 +8,7 @@ func _ready():
 
 func _on_hover():
 	CursorManager.hovered_button = self
-	CursorManager.set_hover_cursor()
+	CursorManager.set_cursor(CursorManager.cursor_hover)
 
 	AudioManager.play_sfx(AudioManager.hover_sound)
 
@@ -16,11 +16,11 @@ func _on_exit():
 	if CursorManager.hovered_button == self:
 		CursorManager.hovered_button = null
 	
-	CursorManager.set_normal_cursor()
+	CursorManager.set_cursor(CursorManager.cursor_normal)
 
 func _on_down():
-	CursorManager.set_click_cursor()
+	CursorManager.set_cursor(CursorManager.cursor_click)
 	AudioManager.play_sfx(AudioManager.click_sound)
 
 func _on_up():
-	CursorManager.set_hover_cursor()
+	CursorManager.set_cursor(CursorManager.cursor_hover)
