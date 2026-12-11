@@ -48,13 +48,13 @@ func start_income_loop():
 		
 		update_ui()
 		
-		for stand in $ScrollContainer/GridContainer.get_children():
+		for stand in stands:
 			if stand.has_method("update_ui"):
 				stand.update_ui()
 		
 		save_game()
 		
-		if check_game_completion():
+		if not game_completed and check_game_completion():
 			game_completed = true
 			$UILayer/CompletionScreen.show_completion()
 
@@ -83,7 +83,7 @@ func _on_settings_button_pressed():
 	settings_popup.visible = true
 
 func check_game_completion():
-	for stand in $ScrollContainer/GridContainer.get_children():
+	for stand in stands:
 		if stand.has_method("get_income"):
 			if stand.level < stand.max_level:
 				return false
