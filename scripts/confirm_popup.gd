@@ -1,7 +1,5 @@
 extends Panel
 
-@onready var warning_label = $VBoxContainer/WarningLabel
-
 func _on_cancel_button_pressed():
 	visible = false
 

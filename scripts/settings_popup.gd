@@ -1,8 +1,12 @@
 extends Panel
 
 func _ready():
-	$MenuContainer/MusicToggle.button_pressed = AudioManager.music_enabled
-	$MenuContainer/SfxToggle.button_pressed = AudioManager.sfx_enabled
+	$MenuContainer/MusicToggle.set_pressed_no_signal(
+		AudioManager.music_enabled
+	)
+	$MenuContainer/SfxToggle.set_pressed_no_signal(
+		AudioManager.sfx_enabled
+	)
 
 func _on_music_toggle_toggled(button_pressed):
 	AudioManager.toggle_music(button_pressed)
