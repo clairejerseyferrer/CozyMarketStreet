@@ -23,7 +23,7 @@ func _ready():
 	update_ui()
 
 func get_income():
-	if !unlocked:
+	if not unlocked:
 		return 0
 	return level * base_income
 
@@ -31,7 +31,7 @@ func update_visibility():
 	level_label.visible = unlocked   
 	cost_label.visible = unlocked
 	upgrade_button.visible = unlocked
-	unlock_button.visible = !unlocked
+	unlock_button.visible = not unlocked
 	
 	staff_sprite.visible = unlocked
 
@@ -57,7 +57,7 @@ func _on_upgrade_button_pressed():
 	if main == null:
 		return
 	
-	if !unlocked:
+	if not unlocked:
 		return
 	
 	if level >= max_level:
