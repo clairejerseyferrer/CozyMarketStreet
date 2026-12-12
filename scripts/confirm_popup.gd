@@ -2,6 +2,7 @@ extends Panel
 
 func _on_cancel_button_pressed():
 	visible = false
+	get_parent().get_node("ConfirmationDimmer").hide()
 
 func _on_yes_button_pressed():
 	if not _delete_save():

@@ -938,6 +938,15 @@ texture = ExtResource("15_0ld40")
 [node name="UILayer" type="CanvasLayer" parent="." unique_id=1773725106]
 layer = 2
 
+[node name="MilestoneDimmer" type="ColorRect" parent="UILayer" unique_id=533873371]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4509804)
+
 [node name="MilestonePopup" type="Panel" parent="UILayer" unique_id=19173460]
 visible = false
 custom_minimum_size = Vector2(450, 200)
@@ -1015,6 +1024,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 0
 texture = ExtResource("13_a8y0u")
 script = ExtResource("13_trceg")
 
