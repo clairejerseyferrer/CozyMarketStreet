@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="LemonadeStandIdle"
+config/name="Cozy Market Street"
 run/main_scene="uid://b304e42bhn13"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="uid://dqscaaqsxricd"
