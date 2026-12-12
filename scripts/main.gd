@@ -39,7 +39,7 @@ func start_income_loop():
 					money += income
 					earned_money = true
 					spawn_popup(
-						"+" + format_money(income),
+						"+$" + format_money(income),
 						stand.global_position + Vector2(200, 0),
 						Color.GREEN
 					)

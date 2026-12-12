@@ -6,9 +6,21 @@ func start(new_text, color):
 	text = new_text
 	modulate = color
 
-	await get_tree().create_timer(0.8).timeout
-	queue_free()
+	var tween = create_tween()
+	tween.set_parallel(true)
 
-func _process(delta):
-	position.y -= speed * delta
-	modulate.a -= delta * 1.5
+	tween.tween_property(
+		self,
+		"position:y",
+		position.y - speed * 0.8,
+		0.8
+	)
+
+	tween.tween_property(
+		self,
+		"modulate:a",
+		0.0,
+		0.8
+	)
+
+	tween.chain().tween_callback(queue_free)

@@ -68,8 +68,8 @@ func _on_upgrade_button_pressed():
 	if main.money >= cost:
 		main.money -= cost
 		main.spawn_popup(
-			"-" + main.format_money(cost), 
-			global_position  + Vector2(300, 0), 
+			"-$" + main.format_money(cost), 
+			global_position  + Vector2(275, 0), 
 			Color.RED)
 		level += 1
 		if level >= max_level:
@@ -95,7 +95,7 @@ func _on_unlock_button_pressed():
 	if main.money >= unlock_cost:
 		main.money -= unlock_cost
 		main.spawn_popup(
-			"-" + main.format_money(unlock_cost),
+			"-$" + main.format_money(unlock_cost),
 			unlock_button.global_position + Vector2(200, 0),
 			Color.RED
 		)
