@@ -4,3 +4,6 @@
 
 # Temporary files
 *.tmp
+
+# Exported builds
+/export/
