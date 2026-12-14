@@ -10,11 +10,11 @@
 [ext_resource type="Texture2D" uid="uid://1qc6ypcci1ej" path="res://art/stands/blue_stall_long.png" id="6_85g3d"]
 [ext_resource type="Texture2D" uid="uid://d241s4p5xtioq" path="res://art/NPC/stall-staffs.png" id="6_dp3eg"]
 [ext_resource type="Texture2D" uid="uid://gddv5vt7lr2u" path="res://art/stands/yellow_stall_long.png" id="7_choun"]
+[ext_resource type="FontFile" uid="uid://cmfiorodm3ewg" path="res://fonts/Chicle-Regular.ttf" id="8_gqmmt"]
 [ext_resource type="Texture2D" uid="uid://cp0286wyucl7h" path="res://art/stands/red_stall_long.png" id="8_ya4ey"]
 [ext_resource type="PackedScene" uid="uid://6qlivtdh70o8" path="res://scenes/settings_popup.tscn" id="9_85g3d"]
 [ext_resource type="Script" uid="uid://8s8ek3pd3dgc" path="res://scripts/milestone_popup.gd" id="10_choun"]
 [ext_resource type="FontFile" uid="uid://dph7ik7faihpt" path="res://fonts/Super Bubble.ttf" id="11_ya4ey"]
-[ext_resource type="FontFile" uid="uid://cd0jxhrg4g33b" path="res://fonts/bubblegun.ttf" id="12_eb6dy"]
 [ext_resource type="Texture2D" uid="uid://dym2m4ck4obc5" path="res://art/background/completion_bg.png" id="13_a8y0u"]
 [ext_resource type="Script" uid="uid://cmfxb4t3em1mh" path="res://scripts/completion_screen.gd" id="13_trceg"]
 [ext_resource type="PackedScene" uid="uid://dch0ofq2g1nh8" path="res://scenes/np_cspawner.tscn" id="14_dp3eg"]
@@ -297,11 +297,11 @@ horizontal_alignment = 1
 
 [node name="LevelLabel" type="Label" parent="ScrollContainer/GridContainer/LemonadeStand" unique_id=303045649]
 layout_mode = 0
-offset_left = 6.0
+offset_left = 12.0
 offset_top = 57.0
-offset_right = 64.0
+offset_right = 70.0
 offset_bottom = 80.0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 15
 text = "Level: 1"
 
@@ -313,12 +313,12 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -70.5
-offset_top = -22.0
+offset_top = -20.0
 offset_right = 70.5
-offset_bottom = 1.0
+offset_bottom = 3.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 13
 text = "Upgrade Cost: $10"
 horizontal_alignment = 1
@@ -396,11 +396,11 @@ horizontal_alignment = 1
 
 [node name="LevelLabel" type="Label" parent="ScrollContainer/GridContainer/JuiceStand" unique_id=987841513]
 layout_mode = 0
-offset_left = 6.0
+offset_left = 12.0
 offset_top = 57.0
-offset_right = 64.0
+offset_right = 70.0
 offset_bottom = 80.0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 15
 text = "Level: 1"
 
@@ -412,12 +412,12 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -70.5
-offset_top = -22.0
+offset_top = -20.0
 offset_right = 70.5
-offset_bottom = 1.0
+offset_bottom = 3.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 13
 text = "Upgrade Cost: $10"
 horizontal_alignment = 1
@@ -511,11 +511,11 @@ horizontal_alignment = 1
 
 [node name="LevelLabel" type="Label" parent="ScrollContainer/GridContainer/SmoothieBar" unique_id=1257133030]
 layout_mode = 0
-offset_left = 6.0
+offset_left = 12.0
 offset_top = 57.0
-offset_right = 64.0
+offset_right = 70.0
 offset_bottom = 80.0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 15
 text = "Level: 1"
 
@@ -527,12 +527,12 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -70.5
-offset_top = -22.0
+offset_top = -20.0
 offset_right = 70.5
-offset_bottom = 1.0
+offset_bottom = 3.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 13
 text = "Upgrade Cost: $10"
 horizontal_alignment = 1
@@ -626,11 +626,11 @@ horizontal_alignment = 1
 
 [node name="LevelLabel" type="Label" parent="ScrollContainer/GridContainer/CoffeeShop" unique_id=137227620]
 layout_mode = 0
-offset_left = 6.0
+offset_left = 12.0
 offset_top = 57.0
-offset_right = 64.0
+offset_right = 70.0
 offset_bottom = 80.0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 15
 text = "Level: 1"
 
@@ -642,12 +642,12 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -70.5
-offset_top = -21.0
+offset_top = -19.0
 offset_right = 70.5
-offset_bottom = 2.0
+offset_bottom = 4.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 13
 text = "Upgrade Cost: $10"
 horizontal_alignment = 1
@@ -741,11 +741,11 @@ horizontal_alignment = 1
 
 [node name="LevelLabel" type="Label" parent="ScrollContainer/GridContainer/DessertCafe" unique_id=1526760648]
 layout_mode = 0
-offset_left = 6.0
+offset_left = 12.0
 offset_top = 57.0
-offset_right = 64.0
+offset_right = 70.0
 offset_bottom = 80.0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 15
 text = "Level: 1"
 
@@ -757,12 +757,12 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -70.5
-offset_top = -21.0
+offset_top = -19.0
 offset_right = 70.5
-offset_bottom = 2.0
+offset_bottom = 4.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 13
 text = "Upgrade Cost: $10"
 horizontal_alignment = 1
@@ -856,11 +856,11 @@ horizontal_alignment = 1
 
 [node name="LevelLabel" type="Label" parent="ScrollContainer/GridContainer/SnackDo" unique_id=360765325]
 layout_mode = 0
-offset_left = 6.0
+offset_left = 12.0
 offset_top = 57.0
-offset_right = 64.0
+offset_right = 70.0
 offset_bottom = 80.0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 15
 text = "Level: 1"
 
@@ -872,12 +872,12 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -70.5
-offset_top = -21.0
+offset_top = -19.0
 offset_right = 70.5
-offset_bottom = 2.0
+offset_bottom = 4.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("12_eb6dy")
+theme_override_fonts/font = ExtResource("8_gqmmt")
 theme_override_font_sizes/font_size = 13
 text = "Upgrade Cost: $10"
 horizontal_alignment = 1
@@ -988,7 +988,7 @@ vertical_alignment = 2
 [node name="MessageText" type="RichTextLabel" parent="UILayer/MilestonePopup/VBoxContainer" unique_id=1137248371]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_fonts/normal_font = ExtResource("12_eb6dy")
+theme_override_fonts/normal_font = ExtResource("8_gqmmt")
 theme_override_fonts/bold_font = ExtResource("11_ya4ey")
 theme_override_font_sizes/normal_font_size = 22
 theme_override_font_sizes/bold_font_size = 23
@@ -1005,8 +1005,8 @@ offset_left = 386.0
 offset_top = 11.0
 offset_right = 433.0
 offset_bottom = 45.0
-theme_override_fonts/font = ExtResource("12_eb6dy")
-theme_override_font_sizes/font_size = 20
+theme_override_fonts/font = ExtResource("8_gqmmt")
+theme_override_font_sizes/font_size = 21
 theme_override_styles/normal = SubResource("StyleBoxFlat_0ld40")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_og1vs")
 theme_override_styles/hover = SubResource("StyleBoxFlat_2wyq8")
@@ -1054,7 +1054,7 @@ horizontal_alignment = 1
 custom_minimum_size = Vector2(0, 200)
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_fonts/normal_font = ExtResource("12_eb6dy")
+theme_override_fonts/normal_font = ExtResource("8_gqmmt")
 theme_override_fonts/bold_font = ExtResource("11_ya4ey")
 theme_override_font_sizes/normal_font_size = 25
 theme_override_font_sizes/bold_font_size = 30
@@ -1079,8 +1079,8 @@ size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(0.76392704, 0, 0.12861472, 1)
-theme_override_fonts/font = ExtResource("12_eb6dy")
-theme_override_font_sizes/font_size = 25
+theme_override_fonts/font = ExtResource("8_gqmmt")
+theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxFlat_a8y0u")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_jkv2x")
 theme_override_styles/hover = SubResource("StyleBoxFlat_jbj1t")
@@ -1094,8 +1094,8 @@ size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0.1764706, 0.30980393, 0.1882353, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(0.50980395, 0.654902, 0.36078432, 1)
-theme_override_fonts/font = ExtResource("12_eb6dy")
-theme_override_font_sizes/font_size = 25
+theme_override_fonts/font = ExtResource("8_gqmmt")
+theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxFlat_muem4")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_dp3eg")
 theme_override_styles/hover = SubResource("StyleBoxFlat_jscy8")

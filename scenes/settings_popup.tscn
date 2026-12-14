@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cjgmcl7pahbfw" path="res://scripts/settings_popup.gd" id="1_s3l5t"]
 [ext_resource type="PackedScene" uid="uid://b8y5pu7qcvsf4" path="res://scenes/ConfirmPopup.tscn" id="2_fdmib"]
-[ext_resource type="FontFile" uid="uid://cd0jxhrg4g33b" path="res://fonts/bubblegun.ttf" id="2_wv7nd"]
+[ext_resource type="FontFile" uid="uid://cmfiorodm3ewg" path="res://fonts/Chicle-Regular.ttf" id="2_m133j"]
 [ext_resource type="Script" uid="uid://dbmralvhsfff6" path="res://scripts/cursor_button.gd" id="3_2bd2y"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s3l5t"]
@@ -145,8 +145,8 @@ alignment = 1
 custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1764706, 0.30980393, 0.1882353, 1)
-theme_override_fonts/font = ExtResource("2_wv7nd")
-theme_override_font_sizes/font_size = 20
+theme_override_fonts/font = ExtResource("2_m133j")
+theme_override_font_sizes/font_size = 21
 text = "Background Music"
 script = ExtResource("3_2bd2y")
 
@@ -154,8 +154,8 @@ script = ExtResource("3_2bd2y")
 custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1764706, 0.30980393, 0.1882353, 1)
-theme_override_fonts/font = ExtResource("2_wv7nd")
-theme_override_font_sizes/font_size = 20
+theme_override_fonts/font = ExtResource("2_m133j")
+theme_override_font_sizes/font_size = 21
 text = "Sound Effects"
 script = ExtResource("3_2bd2y")
 
@@ -170,8 +170,8 @@ size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(0.76392704, 0, 0.12861472, 1)
-theme_override_fonts/font = ExtResource("2_wv7nd")
-theme_override_font_sizes/font_size = 15
+theme_override_fonts/font = ExtResource("2_m133j")
+theme_override_font_sizes/font_size = 21
 theme_override_styles/normal = SubResource("StyleBoxFlat_2bd2y")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_w425h")
 theme_override_styles/hover = SubResource("StyleBoxFlat_8kxbx")
@@ -185,8 +185,8 @@ size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0.50980395, 0.654902, 0.36078432, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(0.10551234, 0.19889268, 0.11380499, 1)
-theme_override_fonts/font = ExtResource("2_wv7nd")
-theme_override_font_sizes/font_size = 15
+theme_override_fonts/font = ExtResource("2_m133j")
+theme_override_font_sizes/font_size = 21
 theme_override_styles/normal = SubResource("StyleBoxFlat_m133j")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_wv7nd")
 theme_override_styles/hover = SubResource("StyleBoxFlat_d4ftr")
@@ -205,8 +205,8 @@ size_flags_horizontal = 4
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(0.76392704, 0, 0.12861472, 1)
-theme_override_fonts/font = ExtResource("2_wv7nd")
-theme_override_font_sizes/font_size = 20
+theme_override_fonts/font = ExtResource("2_m133j")
+theme_override_font_sizes/font_size = 22
 theme_override_styles/normal = SubResource("StyleBoxFlat_2bd2y")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_w425h")
 theme_override_styles/hover = SubResource("StyleBoxFlat_8kxbx")

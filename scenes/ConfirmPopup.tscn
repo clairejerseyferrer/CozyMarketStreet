@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b8y5pu7qcvsf4"]
 
 [ext_resource type="Script" uid="uid://c3iooij016q34" path="res://scripts/confirm_popup.gd" id="1_qbnao"]
-[ext_resource type="FontFile" uid="uid://cd0jxhrg4g33b" path="res://fonts/bubblegun.ttf" id="2_j3qb8"]
+[ext_resource type="FontFile" uid="uid://cmfiorodm3ewg" path="res://fonts/Chicle-Regular.ttf" id="2_lxmwm"]
 [ext_resource type="Script" uid="uid://dbmralvhsfff6" path="res://scripts/cursor_button.gd" id="3_lxmwm"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j3qb8"]
@@ -118,7 +118,7 @@ alignment = 1
 [node name="WarningLabel" type="Label" parent="VBoxContainer" unique_id=1674535413]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1764706, 0.30980393, 0.1882353, 1)
-theme_override_fonts/font = ExtResource("2_j3qb8")
+theme_override_fonts/font = ExtResource("2_lxmwm")
 theme_override_font_sizes/font_size = 25
 text = "Are you sure?
 This will delete all progress.
@@ -136,7 +136,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.50980395, 0.654902, 0.36078432, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(0.10551234, 0.19889268, 0.11380499, 1)
-theme_override_fonts/font = ExtResource("2_j3qb8")
+theme_override_fonts/font = ExtResource("2_lxmwm")
 theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_qbnao")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_8bbee")
@@ -150,7 +150,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(0.76392704, 0, 0.12861472, 1)
-theme_override_fonts/font = ExtResource("2_j3qb8")
+theme_override_fonts/font = ExtResource("2_lxmwm")
 theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_lxmwm")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_kwy5n")
